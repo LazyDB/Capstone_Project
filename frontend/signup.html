@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sign Up • Capstone Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="auth">
+      <h1>Sign Up</h1>
+      <form id="signupForm">
+  <input id="s_fullname" name="full_name" type="text" placeholder="Full name" required />
+  <input id="s_email" name="email" type="email" placeholder="Email" required />
+  <input id="s_password" name="password" type="password" placeholder="Password (min 6 chars)" required />
+  <input id="s_confirm" name="confirm_password" type="password" placeholder="Confirm password" required />
+  <button type="submit">Create Account</button>
+  <p id="signupError" class="form-error" style="display:none;"></p>
+</form>
+
+      <p>Already have an account? <a href="login.html">Login</a></p>
+    </main>
+    <script src="auth.js"></script>
+  </body>
+</html>
